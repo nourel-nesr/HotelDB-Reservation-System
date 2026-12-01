@@ -20,5 +20,7 @@ Relational SQL Server database project for managing hotel rooms, room types, gue
 4. Open and execute queries in `queries/03_queries.sql` against `HotelDB`.
 
 ## Diagrams
-* **Entity-Relationship Diagram (ERD):** ![ERD](diagrams/erd.png)
-* **Relational Mapping Schema:** ![Mapping Schema](diagrams/mapping_schema.png)
+* **Entity-Relationship Diagram (ERD):**
+  ![ERD](diagrams/ERD.jpeg)
+* **Relational Mapping Schema:**
+  ![Mapping Schema](diagrams/mapping_schema.jpeg)
